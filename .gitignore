@@ -1,0 +1,16 @@
+# Pixi
+.pixi/
+__pypackages__/
+
+# Python
+__pycache__/
+*.pyc
+
+# Mojo
+*.o
+*.ll
+*.bc
+
+# OS / Editor
+.DS_Store
+.vscode/
